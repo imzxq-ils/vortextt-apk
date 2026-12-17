@@ -14,9 +14,8 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
-          java-version: '17'
+          java-version: '21'
       - run: |
-          yes | sdkmanager --licenses || true
           npm init -y
           npm install @capacitor/core @capacitor/cli @capacitor/android
           npx cap init VortexTT com.vortextt.app --web-dir www
